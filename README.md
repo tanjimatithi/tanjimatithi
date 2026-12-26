@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Tanjima! 👋
 
-<!--
-**tanjimatithi/tanjimatithi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 My Projects
+
+### 📝 NoteNest – Note Taking Web Application
+
+A simple and responsive note-taking application built with HTML, CSS, and JavaScript.
+
+🌐 **[Visit NoteNest – Live Website](https://tanjimatithi.github.io/NoteNest/)**
+
+💻 **[View Source Code](https://github.com/tanjimatithi/NoteNest)**
+
+## 🛠️ Skills & Technologies
+
+- HTML
+- CSS
+- JavaScript
+- C
+- C++
+- Java
+- Kotlin
+
+## 📫 Connect With Me
+
+- GitHub: [@tanjimatithi](https://github.com/tanjimatithi)
